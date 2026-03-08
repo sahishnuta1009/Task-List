@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>My Glow-up Tracker</title>
+   <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="card">
+      <div class="header">
+        <p>🌟 🎉</p>
+        <h1>My Task List</h1>
+        <p>little wins every single day🎀</p>
+      </div>
+      <div class="progress-section">
+        <div class="progress-level">
+        <p>Today's Progress</p>
+        <p id="progress-text">0/5 done✨</p>
+        </div>
+        
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progress-bar"></div>
+        </div>
+      </div>
+      <div class="task-list" id="task-list">
+      <!-- <div class="task-item">
+          <span class="task-emoji">💧</span>
+          <span class="task-name">Drink 8 glasses of water</span>
+          <button class="delete-btn">🗑️</button>
+          <div class="check-circle"></div>
+        </div>
+      -->
+      </div>
+      <div class="add-section">
+        <input type="text" class="add-input" id="new-task-input" placeholder="Add your own task">
+        <button class="add-btn" id="add-btn" onclick="addTask()">+Add</button>
+      </div>
+    </div>
+  <script src="script.js"></script>
+  </body>
+</html>
